@@ -1,0 +1,188 @@
+/* ===== PAGE (FULL CENTER) ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+
+  /* 🌈 Background image + overlay */
+background-image: url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  height: 100vh;
+
+  /* ✅ PERFECT CENTER */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+  width: 100%;
+  max-width: 450px;
+  padding: 20px;
+  border-radius: 12px;
+
+  /* 🌟 Glass effect */
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
+  text-align: center;
+
+  /* ❌ removed margin that was breaking centering */
+  margin: 0;
+}
+
+/* ===== HEADER ===== */
+h1 {
+  color: #333;
+}
+
+p {
+  color: #ff9800;
+}
+
+/* ===== FORM ===== */
+.task-form {
+  margin-top: 20px;
+}
+
+#inp {
+  display: flex;
+  gap: 10px;
+}
+
+#inp input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+#inp button {
+  padding: 10px 15px;
+  background: #6a11cb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#inp button:hover {
+  background: #5a0fb5;
+}
+
+/* ===== SELECT DROPDOWNS ===== */
+#btns {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+#btns select {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* ===== TASK LIST ===== */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border-left: 5px solid #6a11cb;
+}
+
+/* ===== COMPLETED TASK ===== */
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* ===== BUTTONS ===== */
+.task-list button {
+  margin-left: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.task-list button:first-child {
+  background: #2196F3;
+  color: white;
+}
+
+.task-list button:last-child {
+  background: #ff4d6d;
+  color: white;
+}
+
+/* ===== PRIORITY COLORS ===== */
+.task-list li.high {
+  border-left: 5px solid red;
+}
+
+.task-list li.medium {
+  border-left: 5px solid orange;
+}
+
+.task-list li.low {
+  border-left: 5px solid green;
+}
+
+/* ===== PROGRESS TRACKER (SMALL + CENTERED) ===== */
+.progress-tracker {
+  margin-top: 15px;
+}
+
+.progress-tracker p {
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: #6a11cb;
+}
+
+/* 🔽 SHORT + THIN BAR */
+.progress-bar {
+  width: 60%;
+  height: 5px;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(90deg, #6a11cb, #a044ff);
+  transition: width 0.4s ease-in-out;
+}
+
+/* ===== CLEAR BUTTON ===== */
+.clear-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #333;
+}
